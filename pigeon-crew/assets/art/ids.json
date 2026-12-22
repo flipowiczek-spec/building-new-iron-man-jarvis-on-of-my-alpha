@@ -1,0 +1,86 @@
+{
+"brick": {
+"id": "rbxassetid://102249793591963",
+"hash": "644a70bd627dd58f0889daebdaf3042b"
+},
+"btn": {
+"id": "rbxassetid://97892969777906",
+"hash": "28af3302c2ef25fb20f30ed3c66c1855"
+},
+"check": {
+"id": "rbxassetid://119735101941946",
+"hash": "c3acb3be0cccf6b0d8c586872303c2b8"
+},
+"cobble": {
+"id": "rbxassetid://115327755448594",
+"hash": "955a79935b10f393239accafe843b3be"
+},
+"glow": {
+"id": "rbxassetid://122813062127748",
+"hash": "e6ef5ddddab1860fd7c788c8e23f4f06"
+},
+"grass": {
+"id": "rbxassetid://84068583261855",
+"hash": "8950c5c74773bbb7af3201fe264f63f9"
+},
+"icons1": {
+"id": "rbxassetid://89310771189105",
+"hash": "d2b22932f92dbe67725d62dbaf4f790e"
+},
+"icons2": {
+"id": "rbxassetid://89939488161995",
+"hash": "2a78cf5601ec4ef98d49cccbe3319da9"
+},
+"icons3": {
+"id": "rbxassetid://131128053446589",
+"hash": "74b71be4dfff92158f3e9c9fc784f6fe"
+},
+"icons4": {
+"id": "rbxassetid://86425533698590",
+"hash": "32694f5e6048f8a342363df77faca90e"
+},
+"rays": {
+"id": "rbxassetid://113146112395218",
+"hash": "392a56d800fb886ecd8d0c62706eb79c"
+},
+"roof": {
+"id": "rbxassetid://92640823279484",
+"hash": "91966bde6c6359c80afe7c62b4996529"
+},
+"sprinkle": {
+"id": "rbxassetid://134357606215089",
+"hash": "05fe374a17e2477548487170f160d492"
+},
+"stripes": {
+"id": "rbxassetid://134730969592221",
+"hash": "611a4ca0d70b34f715d95bc46c67cc5f"
+},
+"swirl": {
+"id": "rbxassetid://80442921061551",
+"hash": "b68869a09d4ef9b540a7a88d320cfc41"
+},
+"tiles": {
+"id": "rbxassetid://91738483155704",
+"hash": "1f6e6493343fa72cbea60f2c07e46eb1"
+},
+"ui_bread": {
+"id": "rbxassetid://140082274458376",
+"hash": "f44b92eccf40a7c5c83851528a7d79b2"
+},
+"ui_feather": {
+"id": "rbxassetid://129535287254258",
+"hash": "d19e692f4990d9996721c25efd0c56f5"
+},
+"ui_star": {
+"id": "rbxassetid://80398659197129",
+"hash": "d32406e9fe7dc34791ac6562f7410ccf"
+},
+"ui_stripes": {
+"id": "rbxassetid://129754355082556",
+"hash": "5c4b8afe4fde685e733410bfa64e5289"
+},
+"wood": {
+"id": "rbxassetid://135755458932978",
+"hash": "46b120a10868419564c441c1577862c0"
+}
+}

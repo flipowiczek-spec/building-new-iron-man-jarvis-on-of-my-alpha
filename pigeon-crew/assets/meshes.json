@@ -1,0 +1,1483 @@
+{
+ "style": "stylized cartoon, chunky rounded shapes, hand-painted textures, vibrant saturated colors, cheerful mobile game art",
+ "items": {
+  "Pigeon_street": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, classic grey-blue city pigeon with shiny green and purple neck feathers",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.3573575019836426,
+      3.461779832839966,
+      4.630409240722656
+     ],
+     "mesh": "rbxassetid://131682251171696",
+     "name": "body_geom",
+     "texture": "rbxassetid://91227602930773"
+    },
+    {
+     "size": [
+      3.238029956817627,
+      2.7643814086914062,
+      3.5750956535339355
+     ],
+     "mesh": "rbxassetid://94120994725239",
+     "name": "head_geom",
+     "texture": "rbxassetid://112346906152163"
+    },
+    {
+     "size": [
+      1.5523477792739868,
+      2.002959728240967,
+      2.1657748222351074
+     ],
+     "mesh": "rbxassetid://123780524517840",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://74132119882562"
+    },
+    {
+     "size": [
+      1.56907057762146,
+      2.009315252304077,
+      2.1819815635681152
+     ],
+     "mesh": "rbxassetid://82341076353314",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://84805991408729"
+    }
+   ]
+  },
+  "Pigeon_dusty": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, sandy brown pigeon with messy fluffy feathers and a small patched scarf",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.337214231491089,
+      3.843916416168213,
+      3.642873525619507
+     ],
+     "mesh": "rbxassetid://97156906120720",
+     "name": "body_geom",
+     "texture": "rbxassetid://92258959769731"
+    },
+    {
+     "size": [
+      2.9466097354888916,
+      3.496934413909912,
+      3.356301784515381
+     ],
+     "mesh": "rbxassetid://72108954193740",
+     "name": "head_geom",
+     "texture": "rbxassetid://137039254364749"
+    },
+    {
+     "size": [
+      1.465745449066162,
+      1.826474666595459,
+      2.338259696960449
+     ],
+     "mesh": "rbxassetid://123221333351733",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://124131228632169"
+    },
+    {
+     "size": [
+      1.464348554611206,
+      1.838940143585205,
+      2.3288662433624268
+     ],
+     "mesh": "rbxassetid://81821994083696",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://99509718419302"
+    }
+   ]
+  },
+  "Pigeon_cap": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, sky blue pigeon wearing a red backwards baseball cap",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.261697292327881,
+      4.108898162841797,
+      4.476037979125977
+     ],
+     "mesh": "rbxassetid://111561670341290",
+     "name": "body_geom",
+     "texture": "rbxassetid://131786184295652"
+    },
+    {
+     "size": [
+      3.156230926513672,
+      2.2757163047790527,
+      4.347796440124512
+     ],
+     "mesh": "rbxassetid://103975119788177",
+     "name": "head_geom",
+     "texture": "rbxassetid://77903095027417"
+    },
+    {
+     "size": [
+      0.9568650126457214,
+      1.5991387367248535,
+      2.4122886657714844
+     ],
+     "mesh": "rbxassetid://75003749935003",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://88151136156088"
+    },
+    {
+     "size": [
+      0.9619420766830444,
+      1.589804768562317,
+      2.3805198669433594
+     ],
+     "mesh": "rbxassetid://81081167613700",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://71254610013661"
+    }
+   ]
+  },
+  "Pigeon_mint": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, mint green pigeon wearing a white baker hat and tiny apron",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.1539769172668457,
+      4.39654541015625,
+      3.3480162620544434
+     ],
+     "mesh": "rbxassetid://111336623943855",
+     "name": "body_geom",
+     "texture": "rbxassetid://97001826015266"
+    },
+    {
+     "size": [
+      2.8286972045898438,
+      1.8346672058105469,
+      2.788196086883545
+     ],
+     "mesh": "rbxassetid://138707474763184",
+     "name": "head_geom",
+     "texture": "rbxassetid://118890510788504"
+    },
+    {
+     "size": [
+      1.2670501470565796,
+      1.5159059762954712,
+      1.9583868980407715
+     ],
+     "mesh": "rbxassetid://99213468808772",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://130105190064910"
+    },
+    {
+     "size": [
+      1.2812812328338623,
+      1.5055806636810303,
+      1.9634160995483398
+     ],
+     "mesh": "rbxassetid://91409569933100",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://137044411478942"
+    }
+   ]
+  },
+  "Pigeon_cool": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, orange sunset coloured pigeon wearing black sunglasses and a gold chain",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.43569278717041,
+      5.2079362869262695,
+      3.820138931274414
+     ],
+     "mesh": "rbxassetid://118931590550268",
+     "name": "body_geom",
+     "texture": "rbxassetid://92956534461966"
+    },
+    {
+     "size": [
+      2.843820571899414,
+      2.007884979248047,
+      3.471687078475952
+     ],
+     "mesh": "rbxassetid://139980410363492",
+     "name": "head_geom",
+     "texture": "rbxassetid://122996192405312"
+    },
+    {
+     "size": [
+      1.1458067893981934,
+      1.9755363464355469,
+      2.0227930545806885
+     ],
+     "mesh": "rbxassetid://126893708684610",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://128045653755017"
+    },
+    {
+     "size": [
+      1.1380810737609863,
+      1.9698076248168945,
+      2.01766037940979
+     ],
+     "mesh": "rbxassetid://109017003772346",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://78414216263025"
+    }
+   ]
+  },
+  "Pigeon_berry": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, bright pink strawberry pigeon with seed dots on its belly and a green leaf collar on its head",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.0222344398498535,
+      3.638237476348877,
+      4.634929656982422
+     ],
+     "mesh": "rbxassetid://111837916304833",
+     "name": "body_geom",
+     "texture": "rbxassetid://125624138241359"
+    },
+    {
+     "size": [
+      2.915895938873291,
+      2.901959180831909,
+      3.1826624870300293
+     ],
+     "mesh": "rbxassetid://129330335782482",
+     "name": "head_geom",
+     "texture": "rbxassetid://126148083037754"
+    },
+    {
+     "size": [
+      1.3459970951080322,
+      2.068704605102539,
+      3.1232528686523438
+     ],
+     "mesh": "rbxassetid://93038098896416",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://76840562751950"
+    },
+    {
+     "size": [
+      1.3501251935958862,
+      2.06815505027771,
+      3.121997833251953
+     ],
+     "mesh": "rbxassetid://79267892326797",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://101393287859878"
+    }
+   ]
+  },
+  "Pigeon_wizard": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, purple pigeon wearing a tall starry wizard hat and a blue cape",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.464139461517334,
+      3.802833080291748,
+      3.237194538116455
+     ],
+     "mesh": "rbxassetid://77045186055692",
+     "name": "body_geom",
+     "texture": "rbxassetid://124561781974711"
+    },
+    {
+     "size": [
+      3.1682839393615723,
+      2.619880199432373,
+      3.1148838996887207
+     ],
+     "mesh": "rbxassetid://97488517435363",
+     "name": "head_geom",
+     "texture": "rbxassetid://112813999927075"
+    },
+    {
+     "size": [
+      0.581930935382843,
+      1.1886546611785889,
+      0.5521849393844604
+     ],
+     "mesh": "rbxassetid://124033760640789",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://121601084672085"
+    },
+    {
+     "size": [
+      0.5708264708518982,
+      1.2077412605285645,
+      0.552532434463501
+     ],
+     "mesh": "rbxassetid://138139967291545",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://108670093221193"
+    }
+   ]
+  },
+  "Pigeon_royal": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, white and royal blue pigeon wearing a golden crown and a red royal cape with fur trim",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.38138747215271,
+      2.884760856628418,
+      3.216381549835205
+     ],
+     "mesh": "rbxassetid://107388834170160",
+     "name": "body_geom",
+     "texture": "rbxassetid://100152813898783"
+    },
+    {
+     "size": [
+      2.889251470565796,
+      3.5936121940612793,
+      3.1927034854888916
+     ],
+     "mesh": "rbxassetid://72942739091514",
+     "name": "head_geom",
+     "texture": "rbxassetid://112526625410845"
+    },
+    {
+     "size": [
+      1.1204181909561157,
+      2.180427074432373,
+      1.2875556945800781
+     ],
+     "mesh": "rbxassetid://137676014612372",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://125145005467098"
+    },
+    {
+     "size": [
+      1.1220908164978027,
+      2.1798722743988037,
+      1.3875906467437744
+     ],
+     "mesh": "rbxassetid://127429385651699",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://115014184262068"
+    }
+   ]
+  },
+  "Pigeon_cyber": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, black robot pigeon with glowing cyan neon lines, visor and small antenna",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      2.668307304382324,
+      3.071852922439575,
+      3.45141863822937
+     ],
+     "mesh": "rbxassetid://108154677981990",
+     "name": "body_geom",
+     "texture": "rbxassetid://93539632466272"
+    },
+    {
+     "size": [
+      2.0647196769714355,
+      2.459493637084961,
+      2.3591160774230957
+     ],
+     "mesh": "rbxassetid://109849949913809",
+     "name": "head_geom",
+     "texture": "rbxassetid://123884675516649"
+    },
+    {
+     "size": [
+      0.6677819490432739,
+      1.7315359115600586,
+      2.506734848022461
+     ],
+     "mesh": "rbxassetid://109906411812519",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://106267917090382"
+    },
+    {
+     "size": [
+      0.6844446659088135,
+      1.7318785190582275,
+      2.518296718597412
+     ],
+     "mesh": "rbxassetid://118193148788829",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://107412841238429"
+    }
+   ]
+  },
+  "Pigeon_donut": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, pigeon covered in pink donut icing with rainbow sprinkles and a donut around its neck",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.808574914932251,
+      3.597090244293213,
+      4.34284782409668
+     ],
+     "mesh": "rbxassetid://90625137554976",
+     "name": "body_geom",
+     "texture": "rbxassetid://87231777340548"
+    },
+    {
+     "size": [
+      3.295197010040283,
+      3.7869768142700195,
+      3.6122188568115234
+     ],
+     "mesh": "rbxassetid://73571767348215",
+     "name": "head_geom",
+     "texture": "rbxassetid://118469221169492"
+    },
+    {
+     "size": [
+      1.2317239046096802,
+      1.7685132026672363,
+      2.2343544960021973
+     ],
+     "mesh": "rbxassetid://85824724291692",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://92807906311053"
+    },
+    {
+     "size": [
+      1.2353765964508057,
+      1.774803638458252,
+      2.218550205230713
+     ],
+     "mesh": "rbxassetid://117822416136562",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://115502885197039"
+    }
+   ]
+  },
+  "Pigeon_pizza": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, golden pigeon with a pepperoni pizza slice as a hat and melted cheese on its back",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      2.8750739097595215,
+      3.903623104095459,
+      4.190956115722656
+     ],
+     "mesh": "rbxassetid://103261789507639",
+     "name": "body_geom",
+     "texture": "rbxassetid://104809582494188"
+    },
+    {
+     "size": [
+      3.4493284225463867,
+      2.482935905456543,
+      2.80435848236084
+     ],
+     "mesh": "rbxassetid://71377007635288",
+     "name": "head_geom",
+     "texture": "rbxassetid://91294143141938"
+    },
+    {
+     "size": [
+      0.9043887257575989,
+      1.1168909072875977,
+      1.6955387592315674
+     ],
+     "mesh": "rbxassetid://96601882308370",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://131557441517404"
+    },
+    {
+     "size": [
+      0.9007521867752075,
+      1.1142714023590088,
+      1.7011537551879883
+     ],
+     "mesh": "rbxassetid://93810109482628",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://98095870999958"
+    }
+   ]
+  },
+  "Pigeon_ghost": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, pale translucent white ghost pigeon with glowing lilac cheeks and a wavy ghost tail",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.4816126823425293,
+      4.841026306152344,
+      4.527381896972656
+     ],
+     "mesh": "rbxassetid://90003677133399",
+     "name": "body_geom",
+     "texture": "rbxassetid://113840142867143"
+    },
+    {
+     "size": [
+      1.4883503913879395,
+      0.695586085319519,
+      0.7412489652633667
+     ],
+     "mesh": "rbxassetid://93191608071562",
+     "name": "head_geom",
+     "texture": "rbxassetid://108811658419065"
+    },
+    {
+     "size": [
+      1.5533215999603271,
+      1.6882877349853516,
+      3.2238705158233643
+     ],
+     "mesh": "rbxassetid://93867134690520",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://80536337299733"
+    },
+    {
+     "size": [
+      1.550217866897583,
+      1.694575548171997,
+      3.229384422302246
+     ],
+     "mesh": "rbxassetid://126175690793273",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://137700476845293"
+    }
+   ]
+  },
+  "Pigeon_astro": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, white astronaut pigeon in an orange trimmed space suit with a round helmet collar",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      2.9816842079162598,
+      3.74619460105896,
+      3.36228609085083
+     ],
+     "mesh": "rbxassetid://115713917452478",
+     "name": "body_geom",
+     "texture": "rbxassetid://134786965185859"
+    },
+    {
+     "size": [
+      3.2314047813415527,
+      2.7716293334960938,
+      3.0675148963928223
+     ],
+     "mesh": "rbxassetid://83070299672316",
+     "name": "head_geom",
+     "texture": "rbxassetid://103037159548728"
+    },
+    {
+     "size": [
+      1.3442754745483398,
+      1.6291091442108154,
+      1.186158537864685
+     ],
+     "mesh": "rbxassetid://93063120219758",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://109911746211597"
+    },
+    {
+     "size": [
+      1.3551604747772217,
+      1.6113333702087402,
+      1.1934418678283691
+     ],
+     "mesh": "rbxassetid://136240371416057",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://76943211047862"
+    }
+   ]
+  },
+  "Pigeon_dragon": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, emerald green dragon pigeon with small golden horns, spiky back and dragon wings",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.085634708404541,
+      3.58695912361145,
+      4.474024772644043
+     ],
+     "mesh": "rbxassetid://109873730014663",
+     "name": "body_geom",
+     "texture": "rbxassetid://124002763020058"
+    },
+    {
+     "size": [
+      2.358799457550049,
+      2.287907600402832,
+      2.747023105621338
+     ],
+     "mesh": "rbxassetid://91917830166473",
+     "name": "head_geom",
+     "texture": "rbxassetid://95117145720395"
+    },
+    {
+     "size": [
+      1.0405752658843994,
+      1.655853509902954,
+      1.6675732135772705
+     ],
+     "mesh": "rbxassetid://96535324659538",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://95524016976848"
+    },
+    {
+     "size": [
+      1.0538980960845947,
+      1.6538939476013184,
+      1.6966898441314697
+     ],
+     "mesh": "rbxassetid://118948803729283",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://71339934056466"
+    }
+   ]
+  },
+  "Pigeon_galaxy": {
+   "prompt": "full body cute chubby cartoon pigeon mascot standing upright on two orange feet, big round shiny eyes, small orange beak, wings folded at its sides, deep violet galaxy pigeon with stars and nebula painted feathers and a golden halo",
+   "size": [
+    4.4,
+    5.4,
+    4.8
+   ],
+   "tris": 2200,
+   "seg": "body, head, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      3.2953357696533203,
+      4.638787269592285,
+      4.508513927459717
+     ],
+     "mesh": "rbxassetid://95594660227073",
+     "name": "body_geom",
+     "texture": "rbxassetid://90673960157414"
+    },
+    {
+     "size": [
+      2.598356246948242,
+      2.301636219024658,
+      3.054929256439209
+     ],
+     "mesh": "rbxassetid://99594206687628",
+     "name": "head_geom",
+     "texture": "rbxassetid://118493094524499"
+    },
+    {
+     "size": [
+      0.7382926940917969,
+      1.6009159088134766,
+      2.097607135772705
+     ],
+     "mesh": "rbxassetid://109484837735893",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://138558941708173"
+    },
+    {
+     "size": [
+      0.7458864450454712,
+      1.60440993309021,
+      2.1160874366760254
+     ],
+     "mesh": "rbxassetid://88620888041287",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://110169576953918"
+    }
+   ]
+  },
+  "Boss_Baker": {
+   "prompt": "giant angry cartoon baker boss, huge round belly, white chef hat, big curled moustache, red apron, holding a wooden rolling pin",
+   "size": [
+    18,
+    20,
+    13
+   ],
+   "tris": 7000,
+   "seg": "body, right arm with rolling pin",
+   "parts": [
+    {
+     "size": [
+      14.884702682495117,
+      20,
+      10.910938262939453
+     ],
+     "mesh": "rbxassetid://139195574567242",
+     "name": "body_geom",
+     "texture": "rbxassetid://132511907946346"
+    },
+    {
+     "size": [
+      4.78800106048584,
+      10.513666152954102,
+      3.558001756668091
+     ],
+     "mesh": "rbxassetid://111126797105945",
+     "name": "right arm with rolling pin_geom",
+     "texture": "rbxassetid://110483092069523"
+    }
+   ]
+  },
+  "Boss_Jelly": {
+   "prompt": "giant cartoon jelly queen boss, wobbly translucent pink jelly dome body with angry cute face, golden crown, cherries and whipped cream",
+   "size": [
+    18,
+    18,
+    18
+   ],
+   "tris": 6000,
+   "parts": [
+    {
+     "size": [
+      15.394757270812988,
+      18,
+      15.429402351379395
+     ],
+     "mesh": "rbxassetid://134396642985454",
+     "name": "body_geom",
+     "texture": "rbxassetid://118810385329159"
+    }
+   ]
+  },
+  "Boss_Robo": {
+   "prompt": "giant cartoon evil robot toaster boss, chrome and red toaster body with glowing angry eyes, toast popping out on top, robot arms and legs",
+   "size": [
+    19,
+    19,
+    13
+   ],
+   "tris": 7000,
+   "seg": "body, left arm, right arm",
+   "parts": [
+    {
+     "size": [
+      12.184425354003906,
+      16.431154251098633,
+      11.436481475830078
+     ],
+     "mesh": "rbxassetid://95172065034552",
+     "name": "body_geom",
+     "texture": "rbxassetid://116718800437565"
+    },
+    {
+     "size": [
+      3.7136592864990234,
+      12.083659172058105,
+      4.388531684875488
+     ],
+     "mesh": "rbxassetid://116803328213115",
+     "name": "left arm_geom",
+     "texture": "rbxassetid://105725151737577"
+    },
+    {
+     "size": [
+      3.7132415771484375,
+      9.03919792175293,
+      4.37525749206543
+     ],
+     "mesh": "rbxassetid://92283826104111",
+     "name": "right arm_geom",
+     "texture": "rbxassetid://116999682661665"
+    }
+   ]
+  },
+  "Boss_Gull": {
+   "prompt": "giant cartoon pirate seagull captain boss, black pirate hat with bread emblem, eye patch, blue captain coat, large spread wings",
+   "size": [
+    26,
+    18,
+    13
+   ],
+   "tris": 7000,
+   "seg": "body, left wing, right wing",
+   "parts": [
+    {
+     "size": [
+      9.906820297241211,
+      17.479970932006836,
+      13
+     ],
+     "mesh": "rbxassetid://103413311338871",
+     "name": "body_geom",
+     "texture": "rbxassetid://76019150578693"
+    },
+    {
+     "size": [
+      9.125606536865234,
+      12.935286521911621,
+      4.427119255065918
+     ],
+     "mesh": "rbxassetid://83325967316581",
+     "name": "left wing_geom",
+     "texture": "rbxassetid://133282203018069"
+    },
+    {
+     "size": [
+      9.127052307128906,
+      12.941448211669922,
+      4.364593029022217
+     ],
+     "mesh": "rbxassetid://124924541246456",
+     "name": "right wing_geom",
+     "texture": "rbxassetid://94344005128946"
+    }
+   ]
+  },
+  "House_Bakery": {
+   "prompt": "bakery cottage house, warm orange brick walls, thick pink scalloped roof tiles with icing dripping over the edge, round wooden door, glowing windows with flower boxes, croissant sign",
+   "size": [
+    24,
+    28,
+    22
+   ],
+   "tris": 5000,
+   "parts": [
+    {
+     "size": [
+      14.119264602661133,
+      28,
+      16.296798706054688
+     ],
+     "mesh": "rbxassetid://93064241047721",
+     "name": "body_geom",
+     "texture": "rbxassetid://109672608256233"
+    }
+   ]
+  },
+  "House_Cupcake": {
+   "prompt": "cupcake shaped house, turquoise ribbed cupcake wrapper walls, swirled pink frosting roof with rainbow sprinkles and a cherry on top, round door, round windows with flower boxes",
+   "size": [
+    24,
+    32,
+    24
+   ],
+   "tris": 5000,
+   "parts": [
+    {
+     "size": [
+      24,
+      30.085159301757812,
+      23.747406005859375
+     ],
+     "mesh": "rbxassetid://134338997540062",
+     "name": "body_geom",
+     "texture": "rbxassetid://92267554046177"
+    }
+   ]
+  },
+  "House_Toast": {
+   "prompt": "house shaped like a giant slice of toast bread, golden crust walls, butter and strawberry jam dripping from the roof, wooden round door, windows with striped awnings",
+   "size": [
+    24,
+    26,
+    18
+   ],
+   "tris": 5000,
+   "parts": [
+    {
+     "size": [
+      24,
+      23.576078414916992,
+      15.356042861938477
+     ],
+     "mesh": "rbxassetid://124432940448733",
+     "name": "body_geom",
+     "texture": "rbxassetid://106467059624782"
+    }
+   ]
+  },
+  "House_Donut": {
+   "prompt": "donut shop building, lilac plaster walls, giant pink glazed donut with sprinkles on the roof, striped awning, round window and door",
+   "size": [
+    24,
+    28,
+    22
+   ],
+   "tris": 5000,
+   "parts": [
+    {
+     "size": [
+      19.147869110107422,
+      28,
+      19.24322509765625
+     ],
+     "mesh": "rbxassetid://137410942239178",
+     "name": "body_geom",
+     "texture": "rbxassetid://70799939554295"
+    }
+   ]
+  },
+  "House_Icecream": {
+   "prompt": "ice cream parlour house, waffle cone textured walls, melting mint and strawberry ice cream scoop roof with a wafer stick, round yellow door",
+   "size": [
+    22,
+    32,
+    22
+   ],
+   "tris": 5000,
+   "parts": [
+    {
+     "size": [
+      18.98685646057129,
+      32,
+      18.91422462463379
+     ],
+     "mesh": "rbxassetid://123915091748160",
+     "name": "body_geom",
+     "texture": "rbxassetid://127099611314324"
+    }
+   ]
+  },
+  "House_Cake": {
+   "prompt": "layered birthday cake tower house, cream and berry layers, strawberries on the roof edge, candle chimney, small wooden door and windows",
+   "size": [
+    24,
+    32,
+    24
+   ],
+   "tris": 5000,
+   "parts": [
+    {
+     "size": [
+      23.770187377929688,
+      30.58027458190918,
+      24
+     ],
+     "mesh": "rbxassetid://118071550877033",
+     "name": "body_geom",
+     "texture": "rbxassetid://70696789297664"
+    }
+   ]
+  },
+  "BoxShop": {
+   "prompt": "open market stall pizza shop, red and white striped awning, wooden counter, stone pizza oven behind it, giant pizza slice sign on top, hanging lanterns and basil plants",
+   "size": [
+    34,
+    24,
+    16
+   ],
+   "tris": 8000,
+   "parts": [
+    {
+     "size": [
+      20.55768585205078,
+      18.996139526367188,
+      15.999998092651367
+     ],
+     "mesh": "rbxassetid://129049449194085",
+     "name": "body_geom",
+     "texture": "rbxassetid://78292112372882"
+    }
+   ]
+  },
+  "Toaster": {
+   "prompt": "giant cute living toaster machine with a happy face, big shiny eyes, glossy pink metal body, cream band, two golden slices of toast sticking out of the top, little blue sneakers",
+   "size": [
+    21,
+    19,
+    14
+   ],
+   "tris": 7000,
+   "seg": "toaster body, two toast slices",
+   "parts": [
+    {
+     "size": [
+      16.29091453552246,
+      19,
+      11.73843765258789
+     ],
+     "mesh": "rbxassetid://132907305423077",
+     "name": "toaster body_geom",
+     "texture": "rbxassetid://82612368529165"
+    },
+    {
+     "size": [
+      7.015415191650391,
+      3.2213335037231445,
+      0.29035475850105286
+     ],
+     "mesh": "rbxassetid://81898249602036",
+     "name": "two toast slices_geom",
+     "texture": "rbxassetid://80938310956766"
+    }
+   ]
+  },
+  "UpgradeStation": {
+   "prompt": "pigeon inventor workshop, round wooden and brass workbench building with big cogs, control panel with coloured buttons, pipes, tool rack, light bulbs, purple roof",
+   "size": [
+    26,
+    18,
+    16
+   ],
+   "tris": 8000,
+   "parts": [
+    {
+     "size": [
+      15.568796157836914,
+      18,
+      13.80431842803955
+     ],
+     "mesh": "rbxassetid://110715622331717",
+     "name": "body_geom",
+     "texture": "rbxassetid://133504026220684"
+    }
+   ]
+  },
+  "Rocket": {
+   "prompt": "chubby cartoon rocket, white and red painted panels, round brass window with a pigeon pilot, three red fins",
+   "size": [
+    10,
+    18,
+    10
+   ],
+   "tris": 3500,
+   "parts": [
+    {
+     "size": [
+      10,
+      13.924552917480469,
+      9.98823356628418
+     ],
+     "mesh": "rbxassetid://136752574301700",
+     "name": "body_geom",
+     "texture": "rbxassetid://124025715557853"
+    }
+   ]
+  },
+  "Gear": {
+   "prompt": "chunky golden cartoon cogwheel with rivets, standing upright, facing front",
+   "size": [
+    7,
+    7,
+    1.6
+   ],
+   "tris": 800,
+   "parts": [
+    {
+     "size": [
+      5.769425868988037,
+      5.753595352172852,
+      1.6000003814697266
+     ],
+     "mesh": "rbxassetid://114754726616246",
+     "name": "body_geom",
+     "texture": "rbxassetid://76009577290626"
+    }
+   ]
+  },
+  "Fountain": {
+   "prompt": "round stone bird bath fountain, pink and cream marble, two tiers, sparkling blue water, carved pigeon statue on top",
+   "size": [
+    17,
+    14,
+    17
+   ],
+   "tris": 6000,
+   "parts": [
+    {
+     "size": [
+      14.030533790588379,
+      14,
+      14.084700584411621
+     ],
+     "mesh": "rbxassetid://113562600359961",
+     "name": "body_geom",
+     "texture": "rbxassetid://81497131664054"
+    }
+   ]
+  },
+  "Duck": {
+   "prompt": "yellow rubber duck with a sailor hat",
+   "size": [
+    3,
+    3,
+    3.4
+   ],
+   "tris": 1000,
+   "parts": [
+    {
+     "size": [
+      2.3012471199035645,
+      3,
+      3.1037392616271973
+     ],
+     "mesh": "rbxassetid://126325520227016",
+     "name": "body_geom",
+     "texture": "rbxassetid://86465887792786"
+    }
+   ]
+  },
+  "Portal": {
+   "prompt": "magic portal stone arch, purple stones with glowing runes, golden pigeon wings ornament on top, vines and crystals, empty open middle, two steps",
+   "size": [
+    17,
+    17,
+    7
+   ],
+   "tris": 5000
+  },
+  "SecretShop": {
+   "prompt": "small magical night market stall, purple and gold striped tent roof, shelves with glowing potions and treasure, star lanterns",
+   "size": [
+    18,
+    14,
+    10
+   ],
+   "tris": 6000
+  },
+  "Box_Street": {
+   "prompt": "closed cardboard pizza box with red pizza print and a question mark on the lid, thick square box",
+   "size": [
+    5.4,
+    2.4,
+    5.4
+   ],
+   "tris": 1500,
+   "seg": "box base, lid",
+   "parts": [
+    {
+     "size": [
+      5.392647743225098,
+      0.932591438293457,
+      5.40000057220459
+     ],
+     "mesh": "rbxassetid://78294711301537",
+     "name": "box base_geom",
+     "texture": "rbxassetid://98076186480969"
+    },
+    {
+     "size": [
+      5.324103355407715,
+      1.0044803619384766,
+      5.328631401062012
+     ],
+     "mesh": "rbxassetid://76059370779066",
+     "name": "lid_geom",
+     "texture": "rbxassetid://105420215943666"
+    }
+   ]
+  },
+  "Box_Golden": {
+   "prompt": "closed luxury golden pizza box with ornate corners, ruby and a question mark on the lid, thick square box",
+   "size": [
+    5.4,
+    2.4,
+    5.4
+   ],
+   "tris": 1500,
+   "seg": "box base, lid"
+  },
+  "Box_Cyber": {
+   "prompt": "closed futuristic black pizza box with glowing cyan and magenta neon edges and a question mark on the lid, thick square box",
+   "size": [
+    5.4,
+    2.4,
+    5.4
+   ],
+   "tris": 1500,
+   "seg": "box base, lid"
+  },
+  "Egg_Spotty": {
+   "prompt": "fantasy cream egg with big colourful polka dots and a ribbon, single egg standing in a small straw nest",
+   "size": [
+    4.4,
+    5.4,
+    4.4
+   ],
+   "tris": 1500
+  },
+  "Egg_Golden": {
+   "prompt": "fantasy shiny golden egg with engraved feathers and gems, single egg standing in a small straw nest",
+   "size": [
+    4.4,
+    5.4,
+    4.4
+   ],
+   "tris": 1500
+  },
+  "Egg_Galaxy": {
+   "prompt": "fantasy dark violet galaxy egg with glowing stars and a crystal crown, single egg standing in a small straw nest",
+   "size": [
+    4.4,
+    5.4,
+    4.4
+   ],
+   "tris": 1500
+  },
+  "Tree_Candy": {
+   "prompt": "cotton candy tree, fluffy pink cloud crown, swirled lollipop striped trunk",
+   "size": [
+    13,
+    20,
+    13
+   ],
+   "tris": 1800
+  },
+  "Tree_Apple": {
+   "prompt": "round leafy apple tree, big lush green crown with red apples, chunky brown trunk with roots",
+   "size": [
+    14,
+    20,
+    14
+   ],
+   "tris": 1800
+  },
+  "Tree_Blossom": {
+   "prompt": "cherry blossom tree, big pink and white flower crown, curved brown trunk",
+   "size": [
+    15,
+    20,
+    15
+   ],
+   "tris": 1800
+  },
+  "Tree_Palm": {
+   "prompt": "short chunky palm tree with big leaves and coconuts",
+   "size": [
+    13,
+    20,
+    13
+   ],
+   "tris": 1500
+  },
+  "Bush": {
+   "prompt": "round leafy bush with small colourful flowers",
+   "size": [
+    6,
+    5,
+    6
+   ],
+   "tris": 700
+  },
+  "Flowers": {
+   "prompt": "patch of big cartoon tulips and daisies with leaves",
+   "size": [
+    6,
+    4,
+    6
+   ],
+   "tris": 900
+  },
+  "Mushroom": {
+   "prompt": "three chunky red mushrooms with white spots and grass at the base",
+   "size": [
+    6,
+    6,
+    6
+   ],
+   "tris": 900
+  },
+  "Rock": {
+   "prompt": "cluster of mossy rounded boulders",
+   "size": [
+    8,
+    5,
+    7
+   ],
+   "tris": 700
+  },
+  "Lamp": {
+   "prompt": "curvy street lamp post, dark blue iron with a warm glowing lantern shaped like a pigeon egg and a hanging flower basket",
+   "size": [
+    4,
+    13,
+    4
+   ],
+   "tris": 1200
+  },
+  "Bench": {
+   "prompt": "wooden park bench with baguette shaped armrests",
+   "size": [
+    9,
+    5,
+    4
+   ],
+   "tris": 1000
+  },
+  "SignPost": {
+   "prompt": "wooden sign board on two posts, blank empty flat cream panel, small pigeon on top, leaves at the base",
+   "size": [
+    11,
+    9,
+    2.4
+   ],
+   "tris": 1200
+  },
+  "CrumbPile": {
+   "prompt": "pile of golden bread crumbs, croissants and coins in a wooden crate, overflowing treasure",
+   "size": [
+    7,
+    6,
+    7
+   ],
+   "tris": 2000
+  },
+  "Nest": {
+   "prompt": "round bird nest perch made of woven straw on a short colourful wooden stump, flat top",
+   "size": [
+    5,
+    2,
+    5
+   ],
+   "tris": 900
+  },
+  "Croissant": {
+   "prompt": "golden shiny croissant with glossy glaze",
+   "size": [
+    4.4,
+    2.2,
+    3.2
+   ],
+   "tris": 700
+  },
+  "Baguette": {
+   "prompt": "baguette bread loaf with scored crust, horizontal",
+   "size": [
+    6.2,
+    1.2,
+    1.2
+   ],
+   "tris": 600
+  },
+  "GoldBaguette": {
+   "prompt": "baguette bread loaf made of shiny solid gold with gems, horizontal",
+   "size": [
+    6.2,
+    1.2,
+    1.2
+   ],
+   "tris": 600
+  },
+  "Oven": {
+   "prompt": "brick pizza oven with burning fire inside and a chimney",
+   "size": [
+    10,
+    11,
+    9
+   ],
+   "tris": 3000
+  },
+  "BombCrate": {
+   "prompt": "open wooden crate filled with round bread bombs with burning fuses",
+   "size": [
+    8,
+    7,
+    8
+   ],
+   "tris": 2500
+  },
+  "Cannon": {
+   "prompt": "chunky cartoon pirate cannon, navy blue barrel with golden rings on a wooden carriage with red wheels",
+   "size": [
+    9,
+    9,
+    12
+   ],
+   "tris": 3000
+  },
+  "Cloud": {
+   "prompt": "single fluffy cartoon cloud, soft white with light pink shade below",
+   "size": [
+    40,
+    16,
+    24
+   ],
+   "tris": 900
+  }
+ }
+}

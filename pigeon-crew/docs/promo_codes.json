@@ -1,0 +1,5 @@
+{
+  "codes": [
+    { "code": "PIGEON1", "reward": { "streetBoxes": 1, "crumbs": 250 }, "expiresAt": null }
+  ]
+}
